@@ -1,0 +1,8 @@
+
+{
+  "name": "Sistema de Inspección Country",
+  "description": "Aplicación para el registro de inspecciones y requerimientos de seguridad para contratos de Administradora Country e Imágenes Diagnósticas del Country.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
